@@ -28,25 +28,25 @@ Ce projet implémente une architecture multi-agents médicale capable de :
 
 ## 🧾 Nouvelle consultation
 
-![Nouvelle Consultation](docs/images/nouvelle_consultation.png)
+![Nouvelle Consultation](./docs/images/nouvelle_consultation.png)
 
 ---
 
 ## ❓ Questions dynamiques du patient
 
-![Questions](docs/images/questions.png)
+![Questions](./docs/images/questions.png)
 
 ---
 
 ## 👨‍⚕️ Validation médecin (Human-in-the-loop)
 
-![Validation Médecin](docs/images/validation_medecin.png)
+![Validation Médecin](./docs/images/validation_medecin.png)
 
 ---
 
 ## 📄 Rapport médical final
 
-![Rapport Final](docs/images/rapport_medical_final.png)
+![Rapport Final](./docs/images/rapport_medical_final.png)
 
 ---
 
