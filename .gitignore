@@ -1,0 +1,29 @@
+# Environnement
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# UV
+.uv/
+
+# Rapports générés
+reports/
+consultation_history/
+
+# LangGraph
+.langgraph_cache/
+
+# Python
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

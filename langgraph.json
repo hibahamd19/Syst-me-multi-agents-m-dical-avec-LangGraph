@@ -1,0 +1,10 @@
+{
+  "graphs": {
+    "medical": "./backend/app/graph.py:graph"
+  },
+
+  "source": {
+    "kind": "uv",
+    "root": "."
+  }
+}
